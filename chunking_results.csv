@@ -1,0 +1,4 @@
+Strategy,Params,Chunks,Avg Distance,Context Recall
+Fixed (No Overlap),150/0,9,0.7124,0.4
+Fixed (With Overlap),150/50,13,0.7232,0.4
+Semantic Chunking (95 pct),auto,2,0.8894,0.8
